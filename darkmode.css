@@ -1,0 +1,53 @@
+html#dark-mode-active {
+    background-color: #121212 !important;
+    color: #e0e0e0 !important;
+}
+
+html#dark-mode-active body,
+html#dark-mode-active *:not(img):not(video):not(svg):not(i) {
+    background-color: transparent !important;
+    color: #e0e0e0 !important;
+    border-color: #444 !important;
+    box-shadow: none !important;
+    text-shadow: none !important;
+}
+
+html#dark-mode-active body,
+html#dark-mode-active header,
+html#dark-mode-active nav,
+html#dark-mode-active section,
+html#dark-mode-active article,
+html#dark-mode-active main,
+html#dark-mode-active footer,
+html#dark-mode-active .card, 
+html#dark-mode-active div[class*="container"],
+html#dark-mode-active table,
+html#dark-mode-active tr,
+html#dark-mode-active td {
+    background-color: #121212 !important;
+}
+
+html#dark-mode-active div[class*="card"], 
+html#dark-mode-active div[class*="grid"],
+html#dark-mode-active li {
+    background-color: #1e1e1e !important;
+}
+
+html#dark-mode-active input, 
+html#dark-mode-active textarea, 
+html#dark-mode-active select, 
+html#dark-mode-active button {
+    background-color: #2d2d2d !important;
+    color: #fff !important;
+}
+
+html#dark-mode-active svg,
+html#dark-mode-active img[src*=".svg"],
+html#dark-mode-active i {
+    filter: invert(1) hue-rotate(180deg) !important;
+}
+
+html#dark-mode-active a {
+    color: #64b5f6 !important;
+    text-decoration: underline;
+}

@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "WebUntis DarkMode",
+  "version": "1.0",
+  "description": "Adds a darkmode to the WebUntis web interface.",
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  },
+  "host_permissions": ["*://*.webuntis.com/*"],
+  "content_scripts": [
+    {
+      "matches": ["*://*.webuntis.com/*"],
+      "css": ["darkmode.css"],
+      "js": ["darkmode.js"],
+      "run_at": "document_end"
+    }
+  ]
+}
