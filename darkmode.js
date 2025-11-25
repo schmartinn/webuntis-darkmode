@@ -1,3 +1,5 @@
+// TODO: fix the colors for if a class is cancelled or something changed or a exam / test is planned
+
 (function() {
     const ID_NAME = 'dark-mode-active'; 
     let observer;
